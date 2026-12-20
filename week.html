@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSCI 1101 study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+<nav class="topnav wrap"><a href="index.html">All weeks</a><span id="nav-pager"></span></nav>
+<header class="week-head wrap">
+  <p class="addr-big" id="addr"></p>
+  <h1 id="title">Loading…</h1>
+  <p class="lede" id="blurb"></p>
+  <div id="strip"></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-notes" aria-controls="notes" aria-selected="true">Notes</button>
+    <button role="tab" id="tab-practice" aria-controls="practice" aria-selected="false">Practice</button>
+  </div>
+</header>
+<main class="wrap">
+  <section id="notes" role="tabpanel" aria-labelledby="tab-notes" class="notes"></section>
+  <section id="practice" role="tabpanel" aria-labelledby="tab-practice" hidden>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Show">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="todo" aria-pressed="false">Not answered</button>
+        <button type="button" data-filter="wrong" aria-pressed="false">Got wrong</button>
+      </div>
+      <button type="button" class="btn btn-link" id="reset">Clear my answers</button>
+    </div>
+    <div id="questions"></div>
+    <p class="empty" id="empty" hidden></p>
+  </section>
+</main>
+<script src="assets/core.js?v=2"></script>
+<script src="assets/ui.js?v=2"></script>
+<script src="assets/week.js?v=2"></script>
+</body>
+</html>

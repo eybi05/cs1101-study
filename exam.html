@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock exam · CSCI 1101 study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=2">
+</head>
+<body>
+<nav class="topnav wrap"><a href="index.html">All weeks</a></nav>
+<main class="wrap">
+  <section id="setup">
+    <header class="week-head">
+      <h1>Mock exam</h1>
+      <p class="lede">Random questions from the weeks you pick, in the shape of the real quiz: Part I is choose-one and fill-in (1 point each), Part II is predict the output (2 points each). No answers until you hand it in.</p>
+    </header>
+    <form id="setup-form" class="setup">
+      <fieldset>
+        <legend>Length</legend>
+        <label class="opt"><input type="radio" name="len" value="quiz" checked> <span><strong>Quiz</strong>: 9 + 6 questions, 30 minutes</span></label>
+        <label class="opt"><input type="radio" name="len" value="final"> <span><strong>Final</strong>: 20 + 10 questions, 60 minutes</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Weeks</legend>
+        <div class="week-picks" id="week-picks"></div>
+        <p><button type="button" class="btn btn-link" id="pick-all">Select all</button> <button type="button" class="btn btn-link" id="pick-none">Select none</button></p>
+      </fieldset>
+      <button class="btn" type="submit">Start the exam</button>
+      <p class="error" id="setup-error" role="alert"></p>
+    </form>
+  </section>
+
+  <section id="paper" hidden>
+    <div class="exam-bar">
+      <span id="exam-name"></span>
+      <span class="timer" id="timer" aria-live="off"></span>
+      <button class="btn" type="button" id="submit-top">Hand it in</button>
+    </div>
+    <h2 class="part">Part I: choose one, fill in the blank <small>1 point each</small></h2>
+    <div id="part1"></div>
+    <h2 class="part">Part II: predict the output <small>2 points each</small></h2>
+    <div id="part2"></div>
+    <p><button class="btn" type="button" id="submit">Hand it in</button></p>
+  </section>
+
+  <section id="results" hidden></section>
+</main>
+<script src="assets/core.js?v=2"></script>
+<script src="assets/ui.js?v=2"></script>
+<script src="assets/exam.js?v=2"></script>
+</body>
+</html>
